@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toyota Cars Showcase</title>
+
+<style>
+/* BODY */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+/* HEADER */
+header {
+    background: #d71920;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAVBAR */
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    background: #333;
+}
+
+nav ul li {
+    position: relative;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* DROPDOWN MENU */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    background: #444;
+    list-style: none;
+    padding: 0;
+    min-width: 150px;
+}
+
+.dropdown-menu li {
+    padding: 10px;
+}
+
+.dropdown-menu li a {
+    color: white;
+    display: block;
+}
+
+/* SHOW DROPDOWN ON HOVER */
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 40px;
+    background: #eee;
+}
+
+/* CAR GRID */
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card button {
+    margin-top: 10px;
+    padding: 10px;
+    background: #d71920;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* HIDDEN INFO */
+.more-info {
+    display: none;
+    margin-top: 10px;
+    color: #333;
+}
+
+/* ABOUT */
+.about {
+    padding: 30px;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>Toyota Cars</h1>
+    <p>Explore Innovation & Reliability</p>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+        <!-- <a href="#">Cars ▼</a>-->
+        <a href="#" onclick="toggleDropdown(event)">Cars ▼</a>
+            <ul class="dropdown-menu">
+                <li><a href="toyota.html">Toyota</a></li>
+                <li><a href="bmw.html">BMW</a></li>
+                <li><a href="audi.html">Audi</a></li>
+                <li><a href="tesla.html">Tesla</a></li>
+                <li><a href="ford.html">Ford</a></li>
+                <li><a href="honda.html">Honda</a></li>
+                <li><a href="mercedes.html">Mercedes</a></li>
+                <li><a href="hyundai.html">Hyundai</a></li>
+                <li><a href="kia.html">Kia</a></li>
+                <li><a href="mahindra.html">mahindra</a></li>
+            </ul>
+        </li>
+
+        <li><a href="about.html">About</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Welcome to Toyota World</h2>
+    <p>Discover top Toyota models with performance and comfort.</p>
+</section>
+
+<!-- CAR SECTION -->
+<section id="cars" class="car-container">
+
+    <div class="card">
+        <a href="toyota_fortuner.html" style="text-decoration: none; color: inherit;">
+        <img src="car_Image/toyota_fortuner.jpg" alt="Fortuner">
+        <h3>Fortuner</h3>
+        <p>Powerful SUV with premium features.</p>
+        <button onclick="toggleInfo(this)">Read More</button></a>
+        <div class="more-info">
+            <p>Engine: 2.8L Diesel, Mileage: ~14 km/l, Great for off-road driving.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <a href="toyota_innova.html" style="text-decoration: none; color: inherit;">
+        <img src="car_Image/toyota_Innova.jpg" alt="Innova Crysta">
+        <h3>Innova Crysta</h3>
+        <p>Comfortable family MPV.</p>
+        <button onclick="toggleInfo(this)">Read More</button></a>
+        <div class="more-info">
+            <p>Spacious seating, strong engine, ideal for long trips.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <a href="toyota_camery.html" style="text-decoration: none; color: inherit;">
+        <img src="car_Image/toyota_camery.jpg" alt="Camry">
+        <h3>Camry</h3>
+        <p>Luxury sedan with hybrid technology.</p>
+        <button onclick="toggleInfo(this)">Read More</button></a>
+        <div class="more-info">
+            <p>Hybrid engine, premium interior, smooth performance.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <a href="toyota_glanza.html"style="text-decoration: none; color: inherit;">
+        <img src="car_Image/toyota_glanza.jpg" alt="Glanza">
+        <h3>Glanza</h3>
+        <p>Stylish hatchback with efficiency.</p>
+        <button onclick="toggleInfo(this)">Read More</button></a>
+        <div class="more-info">
+            <p>Fuel efficient, compact design, great for city driving.</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <h2>About Toyota</h2>
+    <p>
+        Toyota is one of the world's leading automobile manufacturers,
+        known for reliability, innovation, and fuel efficiency.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Toyota Showcase | Designed by You</p>
+</footer>
+
+<script>
+function toggleInfo(button) {
+    const info = button.nextElementSibling;
+
+    if (info.style.display === "block") {
+        info.style.display = "none";
+        button.textContent = "Read More";
+    } else {
+        info.style.display = "block";
+        button.textContent = "Show Less";
+    }
+}
+
+function toggleDropdown(event) {
+    event.preventDefault();
+    const menu = event.target.nextElementSibling;
+    menu.style.display = (menu.style.display === "block") ? "none" : "block";
+}
+</script>
+
+</body>
+</html>

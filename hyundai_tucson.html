@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hyundai Tucson Details</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* HEADER */
+header {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAVBAR */
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    background: #333;
+}
+
+nav ul li {
+    position: relative;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* DROPDOWN */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    background: #444;
+    list-style: none;
+    padding: 0;
+    min-width: 150px;
+}
+
+.dropdown-menu li {
+    padding: 10px;
+}
+
+.dropdown-menu li a {
+    color: white;
+    display: block;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* IMAGE */
+.car-image {
+    width: 100%;
+    contain-intrinsic-height: initial;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* DETAILS */
+.details {
+    margin-top: 20px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 10px;
+}
+
+/* BUTTON */
+button {
+    margin-top: 20px;
+    padding: 10px;
+    background: #002c5f; /* Hyundai blue */
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background: #222;
+    color: white;
+    padding: 15px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>Car Details</h1>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+        <!-- <a href="#">Cars ▼</a>-->
+        <a href="#" onclick="toggleDropdown(event)">Cars ▼</a>
+            <ul class="dropdown-menu">
+                <li><a href="toyota.html">Toyota</a></li>
+                <li><a href="bmw.html">BMW</a></li>
+                <li><a href="audi.html">Audi</a></li>
+                <li><a href="tesla.html">Tesla</a></li>
+                <li><a href="ford.html">Ford</a></li>
+                <li><a href="honda.html">Honda</a></li>
+                <li><a href="mercedes.html">Mercedes</a></li>
+                <li><a href="hyundai.html">Hyundai</a></li>
+                <li><a href="kia.html">Kia</a></li>
+                <li><a href="mahindra.html">mahindra</a></li>
+            </ul>
+        </li>
+
+        <li><a href="about.html">About</a></li>
+    </ul>
+</nav>
+<!-- MAIN -->
+<div class="container">
+
+    <!-- Change image path -->
+    <img src="car_Image/hyundai_Tucson.jpg" class="car-image" alt="Hyundai Tucson">
+
+    <div class="details">
+        <h2>Hyundai Tucson</h2>
+
+        <p>
+            Hyundai Tucson is a premium SUV known for its futuristic design,
+            advanced technology, and comfortable driving experience.
+            It offers a perfect blend of performance, safety, and luxury.
+        </p>
+
+        <!-- SPEC TABLE -->
+        <table>
+            <tr>
+                <th>Engine</th>
+                <td>2.0L Petrol / 2.0L Diesel</td>
+            </tr>
+            <tr>
+                <th>Mileage</th>
+                <td>12 - 18 km/l</td>
+            </tr>
+            <tr>
+                <th>Price</th>
+                <td>₹29 - ₹36 Lakh</td>
+            </tr>
+            <tr>
+                <th>Seating</th>
+                <td>5 Seater</td>
+            </tr>
+            <tr>
+                <th>Type</th>
+                <td>SUV</td>
+            </tr>
+        </table>
+
+        <button onclick="showMessage()">Book Test Drive</button>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Car Showcase</p>
+</footer>
+
+<script>
+function showMessage() {
+    alert("Test Drive Booked Successfully!");
+}
+
+function toggleDropdown(event) {
+    event.preventDefault();
+    const menu = event.target.nextElementSibling;
+    menu.style.display = (menu.style.display === "block") ? "none" : "block";
+}
+</script>
+
+</body>
+</html>

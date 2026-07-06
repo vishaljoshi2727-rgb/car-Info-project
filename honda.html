@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Honda Cars Showcase</title>
+
+<style>
+/* BODY */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+}
+
+/* HEADER */
+header {
+    background: #cc0000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAVBAR */
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    background: #333;
+}
+
+nav ul li {
+    position: relative;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* DROPDOWN MENU */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    background: #444;
+    list-style: none;
+    padding: 0;
+    min-width: 150px;
+}
+
+.dropdown-menu li {
+    padding: 10px;
+}
+
+.dropdown-menu li a {
+    color: white;
+    display: block;
+}
+
+/* SHOW DROPDOWN ON HOVER */
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 40px;
+    background: #eee;
+}
+
+/* CAR GRID */
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card button {
+    margin-top: 10px;
+    padding: 10px;
+    background: #cc0000;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* HIDDEN INFO */
+.more-info {
+    display: none;
+    margin-top: 10px;
+    color: #333;
+}
+
+/* ABOUT */
+.about {
+    padding: 30px;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>Honda Cars</h1>
+    <p>The Power of Dreams</p>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+        <!-- <a href="#">Cars ▼</a>-->
+        <a href="#" onclick="toggleDropdown(event)">Cars ▼</a>
+            <ul class="dropdown-menu">
+                <li><a href="toyota.html">Toyota</a></li>
+                <li><a href="bmw.html">BMW</a></li>
+                <li><a href="audi.html">Audi</a></li>
+                <li><a href="tesla.html">Tesla</a></li>
+                <li><a href="ford.html">Ford</a></li>
+                <li><a href="honda.html">Honda</a></li>
+                <li><a href="mercedes.html">Mercedes</a></li>
+                <li><a href="hyundai.html">Hyundai</a></li>
+                <li><a href="kia.html">Kia</a></li>
+                <li><a href="mahindra.html">mahindra</a></li>
+            </ul>
+        </li>
+
+        <li><a href="about.html">About</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Welcome to Honda World</h2>
+    <p>Performance, reliability, and innovation.</p>
+</section>
+
+<!-- CAR SECTION -->
+<section id="cars" class="car-container">
+
+    <div class="card">
+        <a href="honda_city.html" style="text-decoration: none; color: inherit;">
+        <img src="car_Image/honda_city.jpg" alt="Honda City">
+        <h3>Honda City</h3>
+        <p>Popular sedan with comfort and performance.</p>
+        <button onclick="toggleInfo(this)">Read More</button></a>
+        <div class="more-info">
+            <p>1.5L petrol engine, smooth driving, great mileage.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <a href="honda_amaze.html" style="text-decoration: none; color: inherit;">
+        <img src="car_Image/honda_amaze.jpg" alt="Honda Amaze">
+        <h3>Honda Amaze</h3>
+        <p>Compact sedan with efficiency.</p>
+        <button onclick="toggleInfo(this)">Read More</button></a>
+        <div class="more-info">
+            <p>Affordable, fuel-efficient, ideal for city use.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <a href="honda_elevate.html" style="text-decoration: none; color: inherit;">
+        <img src="car_Image/honda_elevate.jpg" alt="Honda Elevate">
+        <h3>Honda Elevate</h3>
+        <p>Modern SUV with stylish design.</p>
+        <button onclick="toggleInfo(this)">Read More</button></a>
+        <div class="more-info">
+            <p>Spacious, powerful engine, advanced safety features.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <a href="honda_civic.html" style="text-decoration: none; color: inherit;">
+        <img src="car_Image/honda_civic.jpg" alt="Honda Civic">
+        <h3>Honda Civic</h3>
+        <p>Sporty and premium sedan.</p>
+        <button onclick="toggleInfo(this)">Read More</button></a>
+        <div class="more-info">
+            <p>Turbo engine, sleek design, high performance.</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <h2>About Honda</h2>
+    <p>
+        Honda is a Japanese automobile manufacturer known for reliability,
+        fuel efficiency, and innovative engineering.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Honda Showcase | Designed by You</p>
+</footer>
+
+<script>
+function toggleInfo(button) {
+    const info = button.nextElementSibling;
+
+    if (info.style.display === "block") {
+        info.style.display = "none";
+        button.textContent = "Read More";
+    } else {
+        info.style.display = "block";
+        button.textContent = "Show Less";
+    }
+}
+
+function toggleDropdown(event) {
+    event.preventDefault();
+    const menu = event.target.nextElementSibling;
+    menu.style.display = (menu.style.display === "block") ? "none" : "block";
+}
+</script>
+
+</body>
+</html>

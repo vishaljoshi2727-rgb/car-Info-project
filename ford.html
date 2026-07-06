@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ford Cars Showcase</title>
+
+<style>
+/* BODY */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+}
+
+/* HEADER */
+header {
+    background: #003478;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAVBAR */
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    background: #333;
+}
+
+nav ul li {
+    position: relative;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* DROPDOWN MENU */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    background: #444;
+    list-style: none;
+    padding: 0;
+    min-width: 150px;
+}
+
+.dropdown-menu li {
+    padding: 10px;
+}
+
+.dropdown-menu li a {
+    color: white;
+    display: block;
+}
+
+/* SHOW DROPDOWN ON HOVER */
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 40px;
+    background: #d9e6f5;
+}
+
+/* CAR GRID */
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card button {
+    margin-top: 10px;
+    padding: 10px;
+    background: #003478;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* HIDDEN INFO */
+.more-info {
+    display: none;
+    margin-top: 10px;
+    color: #333;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    padding: 30px;
+}
+
+/* FOOTER */
+footer {
+    background: #003478;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>Ford Cars</h1>
+    <p>Built Tough & Reliable</p>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+        <!-- <a href="#">Cars ▼</a>-->
+        <a href="#" onclick="toggleDropdown(event)">Cars ▼</a>
+            <ul class="dropdown-menu">
+                <li><a href="toyota.html">Toyota</a></li>
+                <li><a href="bmw.html">BMW</a></li>
+                <li><a href="audi.html">Audi</a></li>
+                <li><a href="tesla.html">Tesla</a></li>
+                <li><a href="ford.html">Ford</a></li>
+                <li><a href="honda.html">Honda</a></li>
+                <li><a href="mercedes.html">Mercedes</a></li>
+                <li><a href="hyundai.html">Hyundai</a></li>
+                <li><a href="kia.html">Kia</a></li>
+                <li><a href="mahindra.html">mahindra</a></li>
+            </ul>
+        </li>
+
+        <li><a href="about.html">About</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Welcome to Ford World</h2>
+    <p>Performance, strength, and innovation.</p>
+</section>
+
+<!-- CAR SECTION -->
+<section id="cars" class="car-container">
+
+    <div class="card">
+        <a href="ford_mustang.html" style="text-decoration: none; color: inherit;">
+        <img src="car_Image/ford_mustang.jpg" alt="Ford Mustang">
+        <h3>Mustang</h3>
+        <p>Iconic sports car with powerful performance.</p>
+        <button onclick="toggleInfo(this)">Read More</button></a>
+        <div class="more-info">
+            <p>5.0L V8 engine, high speed, aggressive design.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <a href="ford_enevour.html" style="text-decoration: none; color: inherit;">
+        <img src="car_Image/ford_endeviour.jpg" alt="Ford Endeavour">
+        <h3>Endeavour</h3>
+        <p>Strong and rugged SUV.</p>
+        <button onclick="toggleInfo(this)">Read More</button></a>
+        <div class="more-info">
+            <p>4x4 capability, powerful diesel engine, off-road ready.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <a href="ford_ecosport.html" style="text-decoration: none; color: inherit;">
+        <img src="car_Image/ford_ecosport.jpg" alt="Ford EcoSport">
+        <h3>EcoSport</h3>
+        <p>Compact SUV with great efficiency.</p>
+        <button onclick="toggleInfo(this)">Read More</button></a>
+        <div class="more-info">
+            <p>Fuel efficient, compact size, perfect for city driving.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <a href="ford_f-150.html" style="text-decoration: none; color: inherit;">
+        <img src="car_Image/ford_f-150.jpg" alt="Ford F-150">
+        <h3>F-150</h3>
+        <p>Best-selling pickup truck.</p>
+        <button onclick="toggleInfo(this)">Read More</button></a>
+        <div class="more-info">
+            <p>High towing capacity, durable build, advanced tech.</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <h2>About Ford</h2>
+    <p>
+        Ford is one of the oldest automobile manufacturers in the world,
+        known for durability, innovation, and powerful vehicles.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Ford Showcase | Designed by You</p>
+</footer>
+
+<script>
+function toggleInfo(button) {
+    const info = button.nextElementSibling;
+
+    if (info.style.display === "block") {
+        info.style.display = "none";
+        button.textContent = "Read More";
+    } else {
+        info.style.display = "block";
+        button.textContent = "Show Less";
+    }
+}
+
+function toggleDropdown(event) {
+    event.preventDefault();
+    const menu = event.target.nextElementSibling;
+    menu.style.display = (menu.style.display === "block") ? "none" : "block";
+}
+</script>
+
+</body>
+</html>

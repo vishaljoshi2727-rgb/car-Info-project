@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Showcase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>Car Showcase</h1>
+    <p>Top 10 Car Companies</p>
+</header>
+
+<!-- NAVBAR -->
+ <nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+        <!-- <a href="#">Cars ▼</a>-->
+        <a href="#" onclick="toggleDropdown(event)">Cars ▼</a>
+            <ul class="dropdown-menu">
+                <li><a href="toyota.html">Toyota</a></li>
+                <li><a href="bmw.html">BMW</a></li>
+                <li><a href="audi.html">Audi</a></li>
+                <li><a href="tesla.html">Tesla</a></li>
+                <li><a href="ford.html">Ford</a></li>
+                <li><a href="honda.html">Honda</a></li>
+                <li><a href="mercedes.html">Mercedes</a></li>
+                <li><a href="hyundai.html">Hyundai</a></li>
+                <li><a href="kia.html">Kia</a></li>
+                <li><a href="mahindra.html">mahindra</a></li>
+            </ul>
+        </li>
+
+        <li><a href="about.html">About</a></li>
+    </ul>
+</nav>
+<!-- MAIN CONTENT -->
+<main>
+
+    <!-- CAR SECTION TEMPLATE -->
+    <section id="toyota" class="car">
+    <a href="toyota.html" style="text-decoration: none";>
+        <img src="car_image/toyota.jpg" alt="Toyota Car">
+        <div>
+            <h2>Toyota</h2>
+            <button onclick="showInfo('Toyota')">More Info</button>
+        </div> 
+    </a>
+    </section>
+
+    <section id="bmw" class="car">
+        <a href="bmw.html" style="text-decoration: none";>
+        <img src="car_image/bmw.jpg" alt="BMW">
+        <div>
+            <h2>BMW</h2>
+            <button onclick="showInfo('BMW')">More Info</button>
+        </div></a>
+    </section>
+
+    <section id="audi" class="car">
+        <a href="audi.html" style="text-decoration: none";>
+        <img src="car_image/audi.jpg" alt="Audi">
+        <div>
+            <h2>Audi</h2>
+            <button onclick="showInfo('Audi')">More Info</button>
+        </div></a>
+    </section>
+
+    <section id="tesla" class="car">
+        <a href="tesla.html" style="text-decoration: none";>
+        <img src="car_image/tesla.jpg" alt="Tesla">
+        <div>
+            <h2>Tesla</h2>
+            <button onclick="showInfo('Tesla')">More Info</button>
+        </div></a>
+    </section>
+
+    <section id="ford" class="car">
+        <a href="ford.html" style="text-decoration: none";>
+        <img src="car_image/ford.jpg" alt="Ford">
+        <div>
+            <h2>Ford</h2>
+            <button onclick="showInfo('Ford')">More Info</button>
+        </div></a>
+    </section>
+
+    <section id="honda" class="car">
+        <a href="honda.html" style="text-decoration: none";>
+        <img src="car_image/honda.jpg" alt="Honda">
+        <div>
+            <h2>Honda</h2>
+            <button onclick="showInfo('Honda')">More Info</button>
+        </div></a>
+    </section>
+
+    <section id="mercedes" class="car">
+        <a href="mercedes.html" style="text-decoration: none";>
+        <img src="car_image/mercedes.jpg" alt="Mercedes">
+        <div>
+            <h2>Mercedes-Benz</h2>
+            <button onclick="showInfo('Mercedes')">More Info</button>
+        </div></a>
+    </section>
+
+    <section id="hyundai" class="car">
+        <a href="hyundai.html" style="text-decoration: none";>
+        <img src="car_image/hyundai.jpg" alt="Hyundai">
+        <div>
+            <h2>Hyundai</h2>
+            <button onclick="showInfo('Hyundai')">More Info</button>
+        </div></a>
+    </section>
+
+    <section id="kia" class="car">
+        <a href="kia.html" style="text-decoration: none";>
+        <img src="car_image/kia.jpg" alt="Kia">
+        <div>
+            <h2>Kia</h2>
+            <button onclick="showInfo('Kia')">More Info</button>
+        </div></a>
+    </section>
+
+    <section id="mahindra" class="car">
+        <a href="mahindra.html" style="text-decoration: none";>
+        <img src="car_image/mahindra.jpg" alt="Mahindra">
+        <div>
+            <h2>Mahindra</h2>
+            <button onclick="showInfo('Mahindra')">More Info</button>
+        </div></a>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Car Showcase | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
